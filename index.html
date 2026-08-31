@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mido Academy | تعليم قيادة السيارات</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Arial,Tahoma,sans-serif;
+    background:#07111f;
+    color:white;
+    line-height:1.8;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+header{
+    background:#050d18;
+    padding:20px 0;
+    position:sticky;
+    top:0;
+    z-index:100;
+    border-bottom:1px solid #ffffff20;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#19d394;
+}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav ul a:hover{
+    color:#19d394;
+}
+
+.hero{
+    min-height:650px;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(135deg,#07111f,#0c2438);
+}
+
+.hero-content{
+    text-align:center;
+    width:100%;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero h1 span{
+    color:#19d394;
+}
+
+.hero p{
+    color:#b5c1ce;
+    font-size:20px;
+    max-width:700px;
+    margin:0 auto 30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 25px;
+    border-radius:10px;
+    margin:5px;
+    font-weight:bold;
+}
+
+.whatsapp{
+    background:#19d394;
+    color:#03150f;
+}
+
+.contact-btn{
+    background:#ffffff12;
+    border:1px solid #ffffff25;
+}
+
+section{
+    padding:80px 0;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.title h2{
+    font-size:38px;
+}
+
+.title p{
+    color:#aab8c9;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.card{
+    background:#0d1b2e;
+    border:1px solid #ffffff12;
+    padding:30px;
+    border-radius:18px;
+    text-align:center;
+}
+
+.card .icon{
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+.card h3{
+    margin-bottom:10px;
+    font-size:22px;
+}
+
+.card p{
+    color:#aab8c9;
+}
+
+.contact{
+    background:#0a1c2d;
+}
+
+.contact-box{
+    text-align:center;
+}
+
+.phone{
+    display:block;
+    background:#ffffff08;
+    border:1px solid #ffffff15;
+    padding:18px;
+    margin:12px auto;
+    border-radius:12px;
+    max-width:450px;
+    font-size:20px;
+}
+
+.social{
+    display:inline-block;
+    padding:12px 20px;
+    margin:5px;
+    border:1px solid #ffffff20;
+    border-radius:10px;
+}
+
+.social:hover{
+    background:#19d394;
+    color:#03150f;
+}
+
+footer{
+    background:#050d18;
+    padding:25px;
+    text-align:center;
+    color:#8998a9;
+}
+
+@media(max-width:750px){
+
+    nav ul{
+        display:none;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .hero p{
+        font-size:17px;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+
+<a href="#" class="logo">
+Mido <span>Academy</span>
+</a>
+
+<ul>
+<li><a href="#about">عن الأكاديمية</a></li>
+<li><a href="#services">الخدمات</a></li>
+<li><a href="#contact">تواصل معنا</a></li>
+</ul>
+
+</nav>
+</div>
+</header>
+
+
+<section class="hero">
+
+<div class="container hero-content">
+
+<h1>
+Mido <span>Academy</span>
+</h1>
+
+<p>
+تعلم قيادة السيارات بثقة وأمان 🚗
+<br>
+تدريب عملي ومنظم يساعدك على اكتساب مهارات القيادة خطوة بخطوة.
+</p>
+
+<a class="btn whatsapp"
+href="https://wa.me/201033855869"
+target="_blank">
+💬 تواصل واتساب
+</a>
+
+<a class="btn contact-btn" href="#contact">
+📞 تواصل معنا
+</a>
+
+</div>
+
+</section>
+
+
+<section id="about">
+
+<div class="container">
+
+<div class="title">
+
+<h2>ليه Mido Academy؟</h2>
+
+<p>
+هدفنا نساعدك تتعلم القيادة بطريقة بسيطة وآمنة.
+</p>
+
+</div>
+
+
+<div class="cards">
+
+<div class="card">
+
+<div class="icon">🎯</div>
+
+<h3>تدريب منظم</h3>
+
+<p>
+تعلم أساسيات القيادة والمهارات العملية بشكل تدريجي.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">🛡️</div>
+
+<h3>قيادة آمنة</h3>
+
+<p>
+التعرف على قواعد الطريق والتعامل الصحيح أثناء القيادة.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">⭐</div>
+
+<h3>بناء الثقة</h3>
+
+<p>
+ممارسة تساعدك على القيادة بثقة والتعامل مع المواقف المختلفة.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="services">
+
+<div class="container">
+
+<div class="title">
+
+<h2>خدمات الأكاديمية</h2>
+
+<p>
+تواصل معنا لمعرفة الأسعار والمواعيد.
+</p>
+
+</div>
+
+
+<div class="cards">
+
+<div class="card">
+
+<div class="icon">🚦</div>
+
+<h3>أساسيات القيادة</h3>
+
+<p>
+التعرف على السيارة والتحكم الأساسي وقواعد المرور.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">🅿️</div>
+
+<h3>تعليم الركن</h3>
+
+<p>
+التدريب على مهارات الركن والمناورة.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">🛣️</div>
+
+<h3>التدريب العملي</h3>
+
+<p>
+تطبيق مهارات القيادة بصورة تدريجية وآمنة.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="contact" id="contact">
+
+<div class="container contact-box">
+
+<div class="title">
+
+<h2>تواصل مع Mido Academy 📞</h2>
+
+<p>
+للحجز والاستفسار عن التدريب والأسعار والمواعيد.
+</p>
+
+</div>
+
+
+<a class="phone"
+href="tel:+201033855869">
+
+📱 +20 10 33855869
+
+</a>
+
+
+<a class="phone"
+href="tel:+201029380920">
+
+📱 +20 10 29380920
+
+</a>
+
+
+<br>
+
+
+<a class="btn whatsapp"
+href="https://wa.me/201033855869"
+target="_blank">
+
+واتساب
+
+</a>
+
+
+<div style="margin-top:25px">
+
+<a class="social"
+href="https://www.youtube.com/@MidoAcademy"
+target="_blank">
+
+▶️ YouTube
+
+</a>
+
+
+<a class="social"
+href="https://www.tiktok.com/@midoacademy0"
+target="_blank">
+
+🎵 TikTok
+
+</a>
+
+
+<a class="social"
+href="https://www.instagram.com/mido_academy?igsi=MWVvcXZvZXRzc2hwcA=="
+target="_blank">
+
+📸 Instagram
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+© 2026 Mido Academy — جميع الحقوق محفوظة
+
+</footer>
+
+</body>
+</html>
